@@ -5,7 +5,7 @@ class script{
 
         public function __construct(){
 
-                $server = "mysqldb.cjuiuqaawwhm.us-east-2.rds.amazonaws.com";
+                $server = "mysqldb1.cjuiuqaawwhm.us-east-2.rds.amazonaws.com";
                 $user = "admin";
                 $pass = "admin123";
                 $db = "customers";
